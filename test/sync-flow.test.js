@@ -248,7 +248,7 @@ test("syncs normally without selecting any tags and preserves custom hashtags wi
 });
 
 test("persists selected tags across Worker restarts and freezes job tags against duplicate callbacks and post-job mutations", async (t) => {
-  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), "tg-memos-sync-"));
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), "nexbridge-"));
   const dbPath = path.join(tmpDir, "state.sqlite");
   t.after(() => fs.rmSync(tmpDir, { recursive: true, force: true }));
 
